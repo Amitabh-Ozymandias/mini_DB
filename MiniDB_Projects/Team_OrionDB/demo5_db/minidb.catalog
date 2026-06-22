@@ -1,0 +1,17 @@
+{
+    "users": {
+        "name": "users",
+        "columns": [
+            "id",
+            "name"
+        ],
+        "types": [
+            "INT",
+            "VARCHAR(50)"
+        ],
+        "primary_key": "id",
+        "b_tree_root": 0,
+        "first_page_id": 1,
+        "last_page_id": 1
+    }
+}

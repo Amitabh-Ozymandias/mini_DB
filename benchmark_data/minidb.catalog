@@ -1,0 +1,19 @@
+{
+    "accounts": {
+        "name": "accounts",
+        "columns": [
+            "id",
+            "name",
+            "balance"
+        ],
+        "types": [
+            "INT",
+            "VARCHAR(50)",
+            "INT"
+        ],
+        "primary_key": "id",
+        "b_tree_root": 72,
+        "first_page_id": 73,
+        "last_page_id": 73
+    }
+}
